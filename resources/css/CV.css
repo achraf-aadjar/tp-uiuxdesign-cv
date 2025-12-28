@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Sensation';
+    src: url('resources/fonts/Sensation_Regular.ttf');
+}
+header span {
+    font-family: 'Sensation';
+    font-size: 38px;
+}
